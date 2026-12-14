@@ -1,93 +1,93 @@
 rank,county,opportunity_score,weighted_score,injured_patients,serious_cases,dynamic,metro,horizon_weather,wx_conditions,wx_peak,weather_lift,active_events,trailing_weight,incident_boost,learned_adj,risk_score
-1,Marion,21945.0,21945.0,11458.7,1289.3,True,indianapolis,68.66095620437954,"12h rain, 5h snow, 2h heavy rain, 2h freezing rain/ice",Mon 07:00,1.43,38.28,132.12,1.75,0.75,100.0
-2,Allen,5182.0,5182.0,3035.3,121.0,True,fortwayne,86.71338394160585,"10h freezing rain/ice, 5h heavy snow, 4h rain, 4h snow, 1h heavy rain",Mon 17:00,1.807,21.16,25.67,1.75,1.087,43.22
-3,Lake,3859.3,3859.3,2152.0,224.7,True,nwindiana,63.1581897810219,"10h snow, 3h freezing rain/ice",Mon 16:00,1.316,28.45,46.85,1.75,1.3,28.04
-6,St. Joseph,2391.0,2391.0,1280.7,75.3,True,southbend,78.71474452554745,"12h freezing rain/ice, 1h snow",Mon 17:00,1.64,12.74,1.68,1.75,1.3,21.65
-9,Hendricks,2072.3,2072.3,1223.3,107.3,True,indianapolis,71.04514598540145,"10h rain, 5h snow, 5h freezing rain/ice",Mon 07:00,1.48,7.37,17.72,1.75,1.3,16.94
-10,Tippecanoe,1842.0,1842.0,993.7,102.3,True,lafayette,85.92304817518249,"11h freezing rain/ice, 3h snow, 2h heavy snow",Mon 16:00,1.79,13.71,3.51,1.75,1.088,15.24
+1,Marion,21945.0,21945.0,11458.7,1289.3,True,indianapolis,68.66095620437954,"12h rain, 5h snow, 2h heavy rain, 2h freezing rain/ice",Mon 07:00,1.43,39.47,133.31,1.75,0.75,100.0
+2,Allen,5182.0,5182.0,3035.3,121.0,True,fortwayne,86.71338394160585,"10h freezing rain/ice, 5h heavy snow, 4h rain, 4h snow, 1h heavy rain",Mon 17:00,1.807,21.16,25.55,1.75,1.087,43.22
+3,Lake,3859.3,3859.3,2152.0,224.7,True,nwindiana,63.1581897810219,"10h snow, 3h freezing rain/ice",Mon 16:00,1.316,28.45,46.62,1.75,1.3,28.04
+6,St. Joseph,2391.0,2391.0,1280.7,75.3,True,southbend,78.71474452554745,"12h freezing rain/ice, 1h snow",Mon 17:00,1.64,12.74,1.67,1.75,1.3,21.65
+9,Hendricks,2072.3,2072.3,1223.3,107.3,True,indianapolis,71.04514598540145,"10h rain, 5h snow, 5h freezing rain/ice",Mon 07:00,1.48,7.39,17.66,1.75,1.3,16.94
+10,Tippecanoe,1842.0,1842.0,993.7,102.3,True,lafayette,85.92304817518249,"11h freezing rain/ice, 3h snow, 2h heavy snow",Mon 16:00,1.79,13.71,3.49,1.75,1.088,15.24
 7,Elkhart,2366.7,2366.7,1319.0,74.0,True,southbend,81.90076029197081,"10h freezing rain/ice, 2h snow, 1h heavy snow",Mon 17:00,1.706,16.07,0.08,1.75,0.843,14.46
-4,Hamilton,2960.3,2960.3,1772.0,134.3,True,indianapolis,70.72977810218978,"8h rain, 6h snow, 4h freezing rain/ice, 1h heavy snow",Mon 07:00,1.474,23.33,20.27,1.75,0.75,13.9
-5,Vanderburgh,2409.7,2409.7,1337.7,76.0,True,evansville,61.90248175182482,"6h rain, 4h heavy rain, 1h snow, 1h freezing rain/ice",Mon 17:00,1.29,7.55,13.6,1.75,1.008,13.31
-12,Johnson,1611.0,1611.0,894.3,50.7,True,indianapolis,66.51742335766424,"14h rain, 4h heavy rain, 1h snow, 1h freezing rain/ice",Mon 07:00,1.386,8.84,7.94,1.75,1.296,12.29
-13,Porter,1461.3,1461.3,881.3,55.3,True,nwindiana,67.39712408759124,"9h snow, 3h freezing rain/ice",Mon 17:00,1.404,5.71,20.26,1.75,1.3,11.33
-8,Delaware,2118.7,2118.7,1159.3,115.3,True,other_in,72.90724817518247,"9h rain, 7h snow, 4h freezing rain/ice, 1h heavy rain",Mon 07:00,1.519,6.83,15.51,1.75,0.793,10.84
-11,Madison,1773.7,1773.7,1014.3,57.7,True,indianapolis,71.26648905109488,"10h rain, 6h snow, 3h freezing rain/ice, 1h heavy rain",Mon 07:00,1.485,11.46,9.54,1.75,0.866,9.69
+4,Hamilton,2960.3,2960.3,1772.0,134.3,True,indianapolis,70.72977810218978,"8h rain, 6h snow, 4h freezing rain/ice, 1h heavy snow",Mon 07:00,1.474,23.37,20.24,1.75,0.75,13.9
+5,Vanderburgh,2409.7,2409.7,1337.7,76.0,True,evansville,61.90248175182482,"6h rain, 4h heavy rain, 1h snow, 1h freezing rain/ice",Mon 17:00,1.29,7.55,13.54,1.75,1.008,13.31
+12,Johnson,1611.0,1611.0,894.3,50.7,True,indianapolis,66.51742335766424,"14h rain, 4h heavy rain, 1h snow, 1h freezing rain/ice",Mon 07:00,1.386,8.85,7.92,1.75,1.296,12.29
+13,Porter,1461.3,1461.3,881.3,55.3,True,nwindiana,67.39712408759124,"9h snow, 3h freezing rain/ice",Mon 17:00,1.404,5.71,20.16,1.75,1.3,11.33
+8,Delaware,2118.7,2118.7,1159.3,115.3,True,other_in,72.90724817518247,"9h rain, 7h snow, 4h freezing rain/ice, 1h heavy rain",Mon 07:00,1.519,6.83,15.43,1.75,0.793,10.84
+11,Madison,1773.7,1773.7,1014.3,57.7,True,indianapolis,71.26648905109488,"10h rain, 6h snow, 3h freezing rain/ice, 1h heavy rain",Mon 07:00,1.485,11.46,9.5,1.75,0.866,9.69
 21,Laporte,909.3,909.3,488.0,61.0,True,nwindiana,80.03912408759125,"12h freezing rain/ice, 1h snow",Mon 17:00,1.667,9.11,0.75,1.75,1.3,8.37
-19,Boone,981.3,981.3,603.3,29.7,True,indianapolis,76.35259708029197,"8h rain, 6h snow, 6h freezing rain/ice, 1h heavy snow",Mon 18:00,1.591,12.98,2.46,1.75,1.217,8.07
-15,Vigo,1255.7,1255.7,644.3,50.3,True,other_in,74.84488905109488,"7h rain, 5h snow, 4h freezing rain/ice, 2h heavy snow, 2h fog",Mon 07:00,1.559,4.45,3.26,1.60736,1.038,7.93
-23,Wayne,832.0,832.0,457.7,32.0,True,other_in,64.93997080291972,"9h rain, 5h heavy rain, 1h heavy snow, 1h snow",Mon 17:00,1.353,5.9,5.37,1.75,1.269,6.07
-22,Monroe,837.7,837.7,407.7,69.7,True,other_in,67.7469197080292,"9h rain, 5h heavy rain, 2h snow, 1h heavy snow, 1h freezing rain/ice",Mon 07:00,1.411,3.45,1.26,1.408,1.3,5.25
-17,Howard,1053.7,1053.7,624.3,40.3,True,other_in,84.91709605839418,"8h freezing rain/ice, 7h snow, 4h rain, 3h heavy snow",Mon 18:00,1.769,3.06,0.13,1.312635,0.75,4.45
-14,Hancock,1439.0,1439.0,850.3,71.7,True,indianapolis,66.43219708029197,"11h rain, 3h freezing rain/ice, 1h snow",Mon 17:00,1.384,0.95,2.52,1.22104,0.75,4.43
-32,Jackson,576.7,576.7,320.0,36.7,True,other_in,63.744656934306576,"9h rain, 2h heavy rain, 2h snow, 1h heavy snow",Mon 07:00,1.328,1.44,8.73,1.5805500000000001,1.3,3.82
-37,Marshall,535.3,535.3,306.0,18.7,True,southbend,86.05916496350366,"11h freezing rain/ice, 2h heavy snow, 1h snow",Mon 15:00,1.793,0.8,3.59,1.259125,1.3,3.81
-29,Dekalb,614.0,614.0,386.3,4.3,True,fortwayne,86.91400291970804,"9h freezing rain/ice, 5h heavy snow, 3h snow",Mon 17:00,1.811,3.92,0.23,1.403235,0.983,3.72
-43,Jasper,484.7,484.7,272.7,32.0,True,nwindiana,84.86207299270072,15h freezing rain/ice,Mon 16:00,1.768,1.9,5.06,1.443075,1.223,3.67
-18,Kosciusko,984.0,984.0,583.0,40.0,True,southbend,77.63942189781022,"8h freezing rain/ice, 3h snow, 1h heavy snow",Mon 17:00,1.617,2.5,0.06,1.25313,0.75,3.63
-33,Warrick,567.0,567.0,342.0,4.3,True,evansville,60.00359124087591,"8h rain, 4h heavy rain, 1h snow",Mon 07:00,1.25,3.19,4.97,1.5677450000000002,1.3,3.51
-52,Wabash,377.7,377.7,222.7,17.7,True,other_in,90.35177343065692,"9h freezing rain/ice, 8h snow, 2h heavy snow, 2h fog",Tue 17:00,1.882,6.87,0.0,1.6876,1.199,3.49
-30,Grant,596.7,596.7,316.0,37.3,True,other_in,81.24621021897812,"7h freezing rain/ice, 5h rain, 5h snow, 4h heavy snow",Mon 17:00,1.693,0.83,0.15,1.0902,1.3,3.47
-16,Bartholomew,1137.0,1137.0,673.3,52.0,True,other_in,65.36058394160584,"10h rain, 5h heavy rain, 4h snow",Mon 07:00,1.362,2.1,0.31,1.2254900000000002,0.75,3.45
-44,Floyd,464.3,464.3,273.0,15.0,True,other_in,66.52585401459855,"12h rain, 4h heavy rain, 1h fog, 1h heavy snow",Tue 18:00,1.386,4.78,4.09,1.6829,1.3,3.42
-46,White,448.3,448.3,235.7,29.7,True,lafayette,85.59808467153286,"11h freezing rain/ice, 2h heavy snow, 1h snow",Mon 17:00,1.783,5.31,2.74,1.66851,1.055,3.42
-54,Montgomery,338.7,338.7,183.7,19.0,True,other_in,80.99883941605842,"8h snow, 7h freezing rain/ice, 5h rain, 1h fog",Mon 17:00,1.687,14.36,4.47,1.75,1.3,3.16
-35,Putnam,558.7,558.7,361.3,19.7,True,other_in,70.54850364963502,"8h rain, 5h snow, 4h freezing rain/ice, 1h heavy rain",Mon 07:00,1.47,5.73,9.2,1.75,0.891,3.11
-27,Noble,629.0,629.0,397.3,3.0,True,fortwayne,81.74414014598541,"8h freezing rain/ice, 5h snow, 2h heavy snow",Mon 16:00,1.703,2.45,0.14,1.25145,0.95,3.09
-47,Clark,439.0,439.0,248.7,9.3,True,other_in,60.45363503649636,"8h rain, 4h heavy rain, 1h fog",Mon 07:00,1.259,5.39,16.73,1.75,1.3,3.05
-39,Dearborn,520.3,520.3,280.3,29.3,True,other_in,59.70039416058394,"9h rain, 3h heavy rain, 1h heavy snow",Mon 07:00,1.244,2.57,4.76,1.4951800000000002,1.3,3.05
-31,Shelby,594.0,594.0,381.7,20.0,True,indianapolis,66.48676642335766,"13h rain, 2h heavy rain, 2h snow, 1h freezing rain/ice",Mon 07:00,1.385,4.51,0.11,1.45632,1.031,3.0
-20,Morgan,977.3,977.3,543.7,60.7,True,indianapolis,65.27305839416059,"13h rain, 3h heavy rain, 2h snow, 1h freezing rain/ice",Mon 07:00,1.36,1.79,1.09,1.2339550000000001,0.75,2.99
-26,Cass,637.3,637.3,375.3,32.3,True,other_in,79.2021897810219,"9h freezing rain/ice, 6h snow",Tue 18:00,1.65,2.22,0.1,1.2266400000000002,0.877,2.75
-24,Harrison,705.0,705.0,460.0,11.7,True,other_in,60.77982481751826,"8h rain, 2h heavy rain, 1h fog, 1h heavy snow",Mon 07:00,1.266,0.75,2.22,1.185835,1.032,2.65
-49,Knox,413.0,413.0,207.7,27.7,True,other_in,66.29117518248175,"11h rain, 2h freezing rain/ice, 1h heavy snow",Mon 07:00,1.381,3.0,2.96,1.44766,1.3,2.61
-28,Gibson,625.7,625.7,437.7,4.0,True,evansville,63.59842335766424,"9h rain, 2h snow, 1h heavy rain, 1h heavy snow",Mon 07:00,1.325,4.2,3.19,1.57925,0.796,2.53
-53,Miami,371.3,371.3,210.0,32.0,True,other_in,83.02118540145986,"9h snow, 9h freezing rain/ice, 1h heavy snow",Mon 18:00,1.73,1.67,0.03,1.16827,1.3,2.37
-41,Huntington,512.7,512.7,318.7,4.7,True,fortwayne,77.46504525547445,"6h snow, 6h freezing rain/ice, 4h heavy snow, 3h rain",Mon 18:00,1.614,0.25,0.16,1.0329,1.127,2.34
-38,Dubois,528.0,528.0,341.7,11.3,True,other_in,59.712350364963505,"12h rain, 2h heavy rain, 1h snow",Mon 07:00,1.244,1.44,0.09,1.14805,1.247,2.28
-55,Steuben,315.3,315.3,177.0,21.0,True,other_in,83.20181605839417,"10h freezing rain/ice, 6h snow, 1h heavy snow",Mon 17:00,1.733,1.6,2.42,1.28129,1.3,2.21
-25,Henry,658.7,658.7,376.3,38.7,True,other_in,68.71537226277371,"11h rain, 3h heavy rain, 3h freezing rain/ice, 2h snow",Mon 07:00,1.432,2.53,0.3,1.26801,0.759,2.2
-36,Clinton,550.7,550.7,311.0,35.3,True,lafayette,82.64723211678833,"8h snow, 8h freezing rain/ice, 5h rain, 1h heavy snow",Mon 17:00,1.722,0.26,0.07,1.029765,0.9,2.13
-50,Lawrence,410.0,410.0,203.0,36.0,True,other_in,64.70697810218978,"8h rain, 4h heavy rain, 2h heavy snow, 1h snow",Mon 07:00,1.348,1.32,0.07,1.13524,1.3,1.98
-34,Lagrange,565.7,565.7,349.0,15.0,True,southbend,80.75036496350366,"10h freezing rain/ice, 3h snow",Mon 16:00,1.682,0.18,0.02,1.018505,0.806,1.9
-40,Whitley,518.7,518.7,349.0,1.0,True,fortwayne,84.8254072992701,"9h freezing rain/ice, 8h snow, 1h heavy snow",Mon 17:00,1.767,1.3,0.18,1.138545,0.75,1.9
-51,Greene,403.0,403.0,217.3,20.3,True,other_in,66.19874452554744,"8h rain, 3h heavy rain, 3h freezing rain/ice, 1h snow",Tue 19:00,1.379,1.37,0.04,1.139305,1.148,1.76
-63,Spencer,251.0,251.0,153.3,9.7,True,other_in,59.84540145985402,"9h rain, 4h heavy rain",Mon 06:00,1.247,5.64,0.1,1.5688400000000002,1.3,1.55
-64,Fulton,250.3,250.3,147.0,10.7,True,other_in,78.54809343065695,"8h freezing rain/ice, 3h snow, 1h heavy snow",Mon 17:00,1.636,2.81,0.96,1.32877,1.132,1.5
-69,Parke,208.0,208.0,120.0,11.0,True,other_in,80.72415328467156,"7h freezing rain/ice, 5h rain, 5h snow, 2h fog, 1h heavy snow",Mon 17:00,1.682,3.95,0.09,1.39977,1.155,1.37
-68,Jay,214.3,214.3,129.0,6.7,True,other_in,67.89928467153284,"17h rain, 4h freezing rain/ice, 2h snow, 1h heavy rain",Mon 07:00,1.415,3.91,0.02,1.39238,1.3,1.33
-58,Randolph,283.0,283.0,152.7,18.3,True,other_in,68.16048175182482,"16h rain, 3h freezing rain/ice, 2h heavy rain, 1h fog",Mon 07:00,1.42,2.44,2.23,1.3553899999999999,0.997,1.32
-77,Carroll,171.3,171.3,105.3,11.3,True,lafayette,81.80937810218977,"9h freezing rain/ice, 6h snow, 1h heavy snow",Mon 17:00,1.704,2.86,2.04,1.38763,1.3,1.28
-61,Jefferson,265.7,265.7,142.3,24.0,True,other_in,62.09592700729929,"10h rain, 3h heavy rain, 2h fog, 1h snow",Mon 07:00,1.294,1.44,0.05,1.14603,1.3,1.24
-59,Wells,277.0,277.0,175.3,9.3,True,fortwayne,83.85255240875912,"8h freezing rain/ice, 6h snow, 4h heavy snow, 3h rain, 1h heavy rain",Mon 17:00,1.747,0.12,0.12,1.01753,1.03,1.23
-62,Franklin,261.0,261.0,145.0,22.0,True,other_in,64.09200000000001,"12h rain, 2h fog, 2h heavy rain, 2h snow, 2h freezing rain/ice",Mon 07:00,1.335,1.17,0.08,1.1209500000000001,1.3,1.23
-67,Posey,222.3,222.3,128.0,9.0,True,evansville,64.72307299270074,"9h rain, 2h heavy rain, 2h snow, 1h freezing rain/ice",Mon 07:00,1.348,1.93,2.03,1.2947849999999999,1.3,1.22
-56,Fountain,313.0,313.0,175.0,21.3,True,other_in,87.2348890510949,"9h freezing rain/ice, 6h snow, 5h fog, 1h rain, 1h heavy snow",Mon 16:00,1.817,0.22,0.06,1.02508,0.85,1.2
-65,Owen,246.0,246.0,143.7,20.0,True,other_in,68.15879562043794,"11h rain, 5h heavy rain, 3h freezing rain/ice, 1h snow",Mon 07:00,1.42,4.36,0.1,1.4415850000000001,0.966,1.18
-42,Scott,488.7,488.7,258.0,39.7,True,other_in,61.14249635036498,"15h rain, 2h heavy rain, 1h snow",Mon 07:00,1.274,0.08,0.2,1.0182749999999998,0.761,1.17
-45,Daviess,460.7,460.7,305.3,1.7,True,other_in,65.10674452554746,"12h rain, 3h heavy rain, 1h heavy snow, 1h freezing rain/ice",Mon 07:00,1.356,0.23,0.05,1.02535,0.75,1.17
-57,Washington,304.0,304.0,161.0,31.7,True,other_in,64.20972262773724,"10h rain, 3h heavy rain, 2h snow, 1h fog, 1h heavy snow",Mon 07:00,1.338,0.68,0.23,1.079145,1.086,1.16
-48,Ripley,419.3,419.3,261.7,17.7,True,other_in,65.81001459854015,"10h rain, 4h snow, 3h fog, 3h heavy rain, 1h freezing rain/ice",Mon 07:00,1.371,0.14,0.16,1.02218,0.804,1.15
-60,Adams,271.7,271.7,147.0,17.3,True,other_in,70.71328467153283,"9h rain, 9h snow, 4h freezing rain/ice, 1h heavy rain",Mon 07:00,1.473,0.12,0.1,1.016425,1.15,1.14
-72,Pulaski,188.3,188.3,98.3,18.0,True,other_in,85.30598540145986,"11h freezing rain/ice, 3h snow",Mon 17:00,1.777,0.07,0.07,1.010545,1.3,1.07
-73,Clay,187.7,187.7,102.7,15.7,True,other_in,68.06513868613138,"11h rain, 3h snow, 3h freezing rain/ice",Mon 18:00,1.418,1.33,0.23,1.14445,1.3,0.96
+19,Boone,981.3,981.3,603.3,29.7,True,indianapolis,76.35259708029197,"8h rain, 6h snow, 6h freezing rain/ice, 1h heavy snow",Mon 18:00,1.591,12.99,2.46,1.75,1.217,8.07
+15,Vigo,1255.7,1255.7,644.3,50.3,True,other_in,74.84488905109488,"7h rain, 5h snow, 4h freezing rain/ice, 2h heavy snow, 2h fog",Mon 07:00,1.559,4.45,3.24,1.60656,1.038,7.92
+23,Wayne,832.0,832.0,457.7,32.0,True,other_in,64.93997080291972,"9h rain, 5h heavy rain, 1h heavy snow, 1h snow",Mon 17:00,1.353,5.9,5.34,1.75,1.269,6.07
+22,Monroe,837.7,837.7,407.7,69.7,True,other_in,67.7469197080292,"9h rain, 5h heavy rain, 2h snow, 1h heavy snow, 1h freezing rain/ice",Mon 07:00,1.411,3.45,1.26,1.407665,1.3,5.25
+17,Howard,1053.7,1053.7,624.3,40.3,True,other_in,84.91709605839418,"8h freezing rain/ice, 7h snow, 4h rain, 3h heavy snow",Mon 18:00,1.769,3.06,0.12,1.3126,0.75,4.45
+14,Hancock,1439.0,1439.0,850.3,71.7,True,indianapolis,66.43219708029197,"11h rain, 3h freezing rain/ice, 1h snow",Mon 17:00,1.384,0.96,2.53,1.222155,0.75,4.43
+37,Marshall,535.3,535.3,306.0,18.7,True,southbend,86.05916496350366,"11h freezing rain/ice, 2h heavy snow, 1h snow",Mon 15:00,1.793,0.8,3.56,1.257545,1.3,3.81
+32,Jackson,576.7,576.7,320.0,36.7,True,other_in,63.744656934306576,"9h rain, 2h heavy rain, 2h snow, 1h heavy snow",Mon 07:00,1.328,1.44,8.69,1.5784150000000001,1.3,3.81
+29,Dekalb,614.0,614.0,386.3,4.3,True,fortwayne,86.91400291970804,"9h freezing rain/ice, 5h heavy snow, 3h snow",Mon 17:00,1.811,3.92,0.23,1.403175,0.983,3.72
+43,Jasper,484.7,484.7,272.7,32.0,True,nwindiana,84.86207299270072,15h freezing rain/ice,Mon 16:00,1.768,1.9,5.03,1.4418400000000002,1.223,3.67
+18,Kosciusko,984.0,984.0,583.0,40.0,True,southbend,77.63942189781022,"8h freezing rain/ice, 3h snow, 1h heavy snow",Mon 17:00,1.617,2.5,0.05,1.252515,0.75,3.63
+33,Warrick,567.0,567.0,342.0,4.3,True,evansville,60.00359124087591,"8h rain, 4h heavy rain, 1h snow",Mon 07:00,1.25,3.19,4.94,1.5665200000000001,1.3,3.5
+52,Wabash,377.7,377.7,222.7,17.7,True,other_in,90.35177343065692,"9h freezing rain/ice, 8h snow, 2h heavy snow, 2h fog",Tue 17:00,1.882,6.87,0.0,1.68736,1.199,3.49
+30,Grant,596.7,596.7,316.0,37.3,True,other_in,81.24621021897812,"7h freezing rain/ice, 5h rain, 5h snow, 4h heavy snow",Mon 17:00,1.693,0.83,0.15,1.090165,1.3,3.47
+16,Bartholomew,1137.0,1137.0,673.3,52.0,True,other_in,65.36058394160584,"10h rain, 5h heavy rain, 4h snow",Mon 07:00,1.362,2.1,0.31,1.22541,0.75,3.45
+44,Floyd,464.3,464.3,273.0,15.0,True,other_in,66.52585401459855,"12h rain, 4h heavy rain, 1h fog, 1h heavy snow",Tue 18:00,1.386,4.78,4.17,1.68677,1.3,3.42
+46,White,448.3,448.3,235.7,29.7,True,lafayette,85.59808467153286,"11h freezing rain/ice, 2h heavy snow, 1h snow",Mon 17:00,1.783,5.31,2.73,1.667835,1.055,3.41
+54,Montgomery,338.7,338.7,183.7,19.0,True,other_in,80.99883941605842,"8h snow, 7h freezing rain/ice, 5h rain, 1h fog",Mon 17:00,1.687,14.36,4.45,1.75,1.3,3.16
+35,Putnam,558.7,558.7,361.3,19.7,True,other_in,70.54850364963502,"8h rain, 5h snow, 4h freezing rain/ice, 1h heavy rain",Mon 07:00,1.47,5.73,9.16,1.75,0.891,3.11
+27,Noble,629.0,629.0,397.3,3.0,True,fortwayne,81.74414014598541,"8h freezing rain/ice, 5h snow, 2h heavy snow",Mon 16:00,1.703,2.45,0.13,1.251415,0.95,3.09
+47,Clark,439.0,439.0,248.7,9.3,True,other_in,60.45363503649636,"8h rain, 4h heavy rain, 1h fog",Mon 07:00,1.259,5.39,19.42,1.75,1.3,3.05
+39,Dearborn,520.3,520.3,280.3,29.3,True,other_in,59.70039416058394,"9h rain, 3h heavy rain, 1h heavy snow",Mon 07:00,1.244,2.57,4.74,1.493995,1.3,3.05
+31,Shelby,594.0,594.0,381.7,20.0,True,indianapolis,66.48676642335766,"13h rain, 2h heavy rain, 2h snow, 1h freezing rain/ice",Mon 07:00,1.385,4.51,0.11,1.4562950000000001,1.03,3.0
+20,Morgan,977.3,977.3,543.7,60.7,True,indianapolis,65.27305839416059,"13h rain, 3h heavy rain, 2h snow, 1h freezing rain/ice",Mon 07:00,1.36,1.8,1.1,1.234945,0.75,2.99
+26,Cass,637.3,637.3,375.3,32.3,True,other_in,79.2021897810219,"9h freezing rain/ice, 6h snow",Tue 18:00,1.65,2.22,0.08,1.2259,0.876,2.74
+24,Harrison,705.0,705.0,460.0,11.7,True,other_in,60.77982481751826,"8h rain, 2h heavy rain, 1h fog, 1h heavy snow",Mon 07:00,1.266,0.75,2.24,1.18675,1.032,2.65
+49,Knox,413.0,413.0,207.7,27.7,True,other_in,66.29117518248175,"11h rain, 2h freezing rain/ice, 1h heavy snow",Mon 07:00,1.381,3.0,2.94,1.44689,1.3,2.6
+28,Gibson,625.7,625.7,437.7,4.0,True,evansville,63.59842335766424,"9h rain, 2h snow, 1h heavy rain, 1h heavy snow",Mon 07:00,1.325,4.2,3.18,1.578445,0.796,2.53
+53,Miami,371.3,371.3,210.0,32.0,True,other_in,83.02118540145986,"9h snow, 9h freezing rain/ice, 1h heavy snow",Mon 18:00,1.73,1.67,0.01,1.16746,1.3,2.37
+41,Huntington,512.7,512.7,318.7,4.7,True,fortwayne,77.46504525547445,"6h snow, 6h freezing rain/ice, 4h heavy snow, 3h rain",Mon 18:00,1.614,0.25,0.16,1.03286,1.127,2.34
+38,Dubois,528.0,528.0,341.7,11.3,True,other_in,59.712350364963505,"12h rain, 2h heavy rain, 1h snow",Mon 07:00,1.244,1.44,0.09,1.14803,1.247,2.28
+55,Steuben,315.3,315.3,177.0,21.0,True,other_in,83.20181605839417,"10h freezing rain/ice, 6h snow, 1h heavy snow",Mon 17:00,1.733,1.6,2.41,1.28071,1.3,2.21
+25,Henry,658.7,658.7,376.3,38.7,True,other_in,68.71537226277371,"11h rain, 3h heavy rain, 3h freezing rain/ice, 2h snow",Mon 07:00,1.432,2.53,0.3,1.267935,0.759,2.2
+36,Clinton,550.7,550.7,311.0,35.3,True,lafayette,82.64723211678833,"8h snow, 8h freezing rain/ice, 5h rain, 1h heavy snow",Mon 17:00,1.722,0.26,0.07,1.0297450000000001,0.9,2.13
+50,Lawrence,410.0,410.0,203.0,36.0,True,other_in,64.70697810218978,"8h rain, 4h heavy rain, 2h heavy snow, 1h snow",Mon 07:00,1.348,1.32,0.07,1.1352200000000001,1.3,1.98
+34,Lagrange,565.7,565.7,349.0,15.0,True,southbend,80.75036496350366,"10h freezing rain/ice, 3h snow",Mon 16:00,1.682,0.18,0.02,1.0185,0.806,1.9
+40,Whitley,518.7,518.7,349.0,1.0,True,fortwayne,84.8254072992701,"9h freezing rain/ice, 8h snow, 1h heavy snow",Mon 17:00,1.767,1.3,0.18,1.1384999999999998,0.75,1.9
+51,Greene,403.0,403.0,217.3,20.3,True,other_in,66.19874452554744,"8h rain, 3h heavy rain, 3h freezing rain/ice, 1h snow",Tue 19:00,1.379,1.37,0.04,1.1392950000000002,1.148,1.76
+63,Spencer,251.0,251.0,153.3,9.7,True,other_in,59.84540145985402,"9h rain, 4h heavy rain",Mon 06:00,1.247,5.64,0.1,1.568815,1.3,1.55
+64,Fulton,250.3,250.3,147.0,10.7,True,other_in,78.54809343065695,"8h freezing rain/ice, 3h snow, 1h heavy snow",Mon 17:00,1.636,2.81,0.04,1.28264,1.132,1.44
+69,Parke,208.0,208.0,120.0,11.0,True,other_in,80.72415328467156,"7h freezing rain/ice, 5h rain, 5h snow, 2h fog, 1h heavy snow",Mon 17:00,1.682,3.95,0.09,1.3997499999999998,1.155,1.37
+68,Jay,214.3,214.3,129.0,6.7,True,other_in,67.89928467153284,"17h rain, 4h freezing rain/ice, 2h snow, 1h heavy rain",Mon 07:00,1.415,3.91,0.02,1.392375,1.3,1.33
+58,Randolph,283.0,283.0,152.7,18.3,True,other_in,68.16048175182482,"16h rain, 3h freezing rain/ice, 2h heavy rain, 1h fog",Mon 07:00,1.42,2.44,2.22,1.3548749999999998,0.997,1.32
+77,Carroll,171.3,171.3,105.3,11.3,True,lafayette,81.80937810218977,"9h freezing rain/ice, 6h snow, 1h heavy snow",Mon 17:00,1.704,2.86,2.03,1.38713,1.3,1.28
+61,Jefferson,265.7,265.7,142.3,24.0,True,other_in,62.09592700729929,"10h rain, 3h heavy rain, 2h fog, 1h snow",Mon 07:00,1.294,1.44,0.05,1.14602,1.3,1.24
+59,Wells,277.0,277.0,175.3,9.3,True,fortwayne,83.85255240875912,"8h freezing rain/ice, 6h snow, 4h heavy snow, 3h rain, 1h heavy rain",Mon 17:00,1.747,0.12,0.12,1.0174999999999998,1.03,1.23
+62,Franklin,261.0,261.0,145.0,22.0,True,other_in,64.09200000000001,"12h rain, 2h fog, 2h heavy rain, 2h snow, 2h freezing rain/ice",Mon 07:00,1.335,1.17,0.08,1.12093,1.3,1.23
+67,Posey,222.3,222.3,128.0,9.0,True,evansville,64.72307299270074,"9h rain, 2h heavy rain, 2h snow, 1h freezing rain/ice",Mon 07:00,1.348,1.93,2.02,1.2943149999999999,1.3,1.22
+56,Fountain,313.0,313.0,175.0,21.3,True,other_in,87.2348890510949,"9h freezing rain/ice, 6h snow, 5h fog, 1h rain, 1h heavy snow",Mon 16:00,1.817,0.22,0.05,1.025065,0.85,1.2
+65,Owen,246.0,246.0,143.7,20.0,True,other_in,68.15879562043794,"11h rain, 5h heavy rain, 3h freezing rain/ice, 1h snow",Mon 07:00,1.42,4.36,0.1,1.4415600000000002,0.966,1.18
+42,Scott,488.7,488.7,258.0,39.7,True,other_in,61.14249635036498,"15h rain, 2h heavy rain, 1h snow",Mon 07:00,1.274,0.08,0.22,1.019075,0.76,1.17
+45,Daviess,460.7,460.7,305.3,1.7,True,other_in,65.10674452554746,"12h rain, 3h heavy rain, 1h heavy snow, 1h freezing rain/ice",Mon 07:00,1.356,0.23,0.05,1.025335,0.75,1.17
+57,Washington,304.0,304.0,161.0,31.7,True,other_in,64.20972262773724,"10h rain, 3h heavy rain, 2h snow, 1h fog, 1h heavy snow",Mon 07:00,1.338,0.68,0.25,1.080115,1.086,1.16
+48,Ripley,419.3,419.3,261.7,17.7,True,other_in,65.81001459854015,"10h rain, 4h snow, 3h fog, 3h heavy rain, 1h freezing rain/ice",Mon 07:00,1.371,0.14,0.16,1.02214,0.804,1.15
+60,Adams,271.7,271.7,147.0,17.3,True,other_in,70.71328467153283,"9h rain, 9h snow, 4h freezing rain/ice, 1h heavy rain",Mon 07:00,1.473,0.12,0.1,1.0164,1.15,1.14
+72,Pulaski,188.3,188.3,98.3,18.0,True,other_in,85.30598540145986,"11h freezing rain/ice, 3h snow",Mon 17:00,1.777,0.07,0.06,1.010155,1.3,1.07
+73,Clay,187.7,187.7,102.7,15.7,True,other_in,68.06513868613138,"11h rain, 3h snow, 3h freezing rain/ice",Mon 18:00,1.418,1.33,0.22,1.144395,1.3,0.96
 74,Tipton,184.3,184.3,103.7,6.7,True,other_in,80.52687591240877,"7h snow, 7h freezing rain/ice, 5h rain, 2h heavy snow",Mon 17:00,1.678,0.55,0.0,1.05458,1.204,0.95
-71,Vermillion,200.3,200.3,107.7,13.7,True,other_in,86.83370014598542,"9h freezing rain/ice, 3h heavy snow, 2h snow, 1h rain",Mon 17:00,1.809,0.71,0.03,1.07209,1.001,0.94
-66,Jennings,223.0,223.0,126.0,18.3,True,other_in,62.742481751824826,"8h rain, 4h heavy rain, 2h snow, 1h heavy snow",Mon 07:00,1.307,0.08,0.19,1.017525,1.3,0.94
-75,Rush,183.3,183.3,92.7,20.3,True,other_in,66.47542335766423,"12h rain, 3h freezing rain/ice, 2h heavy rain, 1h snow",Mon 07:00,1.385,3.51,0.05,1.35353,1.113,0.93
-70,Sullivan,204.7,204.7,107.0,9.3,True,other_in,68.62769343065693,"11h rain, 3h snow, 2h heavy rain, 2h freezing rain/ice",Mon 17:00,1.43,2.26,0.04,1.22831,1.026,0.9
-76,Fayette,171.7,171.7,83.3,11.0,True,other_in,66.83640875912408,"13h rain, 2h fog, 2h heavy rain, 2h snow, 1h freezing rain/ice",Mon 07:00,1.392,1.35,0.1,1.13953,1.3,0.86
-82,Decatur,121.7,121.7,69.0,9.0,True,other_in,66.79716788321167,"9h rain, 3h heavy rain, 1h fog, 1h heavy snow, 1h snow, 1h freezing rain/ice",Mon 07:00,1.392,1.88,3.77,1.37622,1.3,0.74
-80,Starke,124.7,124.7,70.0,8.3,True,other_in,80.182598540146,"11h freezing rain/ice, 1h heavy snow",Mon 17:00,1.67,0.08,0.14,1.015075,1.3,0.67
+71,Vermillion,200.3,200.3,107.7,13.7,True,other_in,86.83370014598542,"9h freezing rain/ice, 3h heavy snow, 2h snow, 1h rain",Mon 17:00,1.809,0.71,0.03,1.072085,1.001,0.94
+66,Jennings,223.0,223.0,126.0,18.3,True,other_in,62.742481751824826,"8h rain, 4h heavy rain, 2h snow, 1h heavy snow",Mon 07:00,1.307,0.08,0.19,1.0174750000000001,1.3,0.94
+75,Rush,183.3,183.3,92.7,20.3,True,other_in,66.47542335766423,"12h rain, 3h freezing rain/ice, 2h heavy rain, 1h snow",Mon 07:00,1.385,3.51,0.05,1.35352,1.113,0.93
+70,Sullivan,204.7,204.7,107.0,9.3,True,other_in,68.62769343065693,"11h rain, 3h snow, 2h heavy rain, 2h freezing rain/ice",Mon 17:00,1.43,2.26,0.04,1.2283,1.026,0.9
+76,Fayette,171.7,171.7,83.3,11.0,True,other_in,66.83640875912408,"13h rain, 2h fog, 2h heavy rain, 2h snow, 1h freezing rain/ice",Mon 07:00,1.392,1.35,0.1,1.139505,1.3,0.86
+82,Decatur,121.7,121.7,69.0,9.0,True,other_in,66.79716788321167,"9h rain, 3h heavy rain, 1h fog, 1h heavy snow, 1h snow, 1h freezing rain/ice",Mon 07:00,1.392,1.88,3.76,1.37531,1.3,0.73
+80,Starke,124.7,124.7,70.0,8.3,True,other_in,80.182598540146,"11h freezing rain/ice, 1h heavy snow",Mon 17:00,1.67,0.08,0.14,1.014835,1.3,0.67
 79,Orange,145.0,145.0,72.3,13.7,True,other_in,62.65756204379563,"11h rain, 4h heavy rain, 2h snow",Mon 07:00,1.305,1.18,0.01,1.118155,1.3,0.67
-83,Newton,101.7,101.7,57.7,4.0,True,nwindiana,68.56300729927007,"7h snow, 3h freezing rain/ice, 2h fog, 1h heavy snow",Mon 17:00,1.428,2.77,0.11,1.281925,1.3,0.59
-81,Brown,123.3,123.3,63.3,11.3,True,other_in,64.98396350364963,"12h rain, 3h heavy rain, 1h heavy snow, 1h freezing rain/ice",Mon 07:00,1.354,0.15,2.26,1.12799,1.3,0.59
+83,Newton,101.7,101.7,57.7,4.0,True,nwindiana,68.56300729927007,"7h snow, 3h freezing rain/ice, 2h fog, 1h heavy snow",Mon 17:00,1.428,2.77,0.11,1.281895,1.3,0.59
+81,Brown,123.3,123.3,63.3,11.3,True,other_in,64.98396350364963,"12h rain, 3h heavy rain, 1h heavy snow, 1h freezing rain/ice",Mon 07:00,1.354,0.15,2.25,1.127445,1.3,0.59
 78,Martin,147.3,147.3,83.0,7.7,True,other_in,61.80499270072993,"9h rain, 4h heavy rain, 2h snow",Mon 07:00,1.288,2.68,0.0,1.26831,0.975,0.57
 87,Warren,88.3,88.3,47.7,9.3,True,other_in,90.89209576642335,"11h freezing rain/ice, 7h fog, 2h snow, 1h heavy snow",Mon 17:00,1.894,0.0,0.0,1.00022,1.3,0.53
 85,Benton,99.3,99.3,55.3,4.7,True,other_in,88.43789781021898,"12h freezing rain/ice, 4h fog, 1h snow",Mon 16:00,1.842,0.07,0.01,1.00791,0.975,0.44
-84,Pike,101.0,101.0,67.0,0.7,True,other_in,62.595328467153294,"10h rain, 2h heavy rain, 1h snow, 1h heavy snow",Mon 07:00,1.304,2.22,0.03,1.223,1.034,0.4
-86,Crawford,89.7,89.7,43.7,5.0,True,other_in,59.016437956204385,"12h rain, 2h heavy rain",Mon 07:00,1.23,0.57,0.03,1.05836,1.3,0.37
-88,Switzerland,88.0,88.0,44.0,8.3,True,other_in,63.33661313868613,"8h heavy rain, 6h rain, 2h fog, 1h snow, 1h freezing rain/ice",Mon 07:00,1.32,0.03,0.03,1.0042149999999999,1.3,0.37
-89,Perry,78.3,78.3,42.7,4.7,True,other_in,59.65778102189782,"7h rain, 3h heavy rain, 1h heavy snow",Mon 07:00,1.243,0.17,0.02,1.017955,1.3,0.31
-90,Union,59.3,59.3,32.7,3.3,True,other_in,64.09353284671533,"11h rain, 2h heavy rain, 2h snow, 1h fog, 1h freezing rain/ice",Mon 06:00,1.335,0.32,0.03,1.03333,1.049,0.21
+84,Pike,101.0,101.0,67.0,0.7,True,other_in,62.595328467153294,"10h rain, 2h heavy rain, 1h snow, 1h heavy snow",Mon 07:00,1.304,2.22,0.03,1.222995,1.034,0.4
+86,Crawford,89.7,89.7,43.7,5.0,True,other_in,59.016437956204385,"12h rain, 2h heavy rain",Mon 07:00,1.23,0.57,0.03,1.05835,1.3,0.37
+88,Switzerland,88.0,88.0,44.0,8.3,True,other_in,63.33661313868613,"8h heavy rain, 6h rain, 2h fog, 1h snow, 1h freezing rain/ice",Mon 07:00,1.32,0.03,0.03,1.0042099999999998,1.3,0.37
+89,Perry,78.3,78.3,42.7,4.7,True,other_in,59.65778102189782,"7h rain, 3h heavy rain, 1h heavy snow",Mon 07:00,1.243,0.17,0.02,1.01795,1.3,0.31
+90,Union,59.3,59.3,32.7,3.3,True,other_in,64.09353284671533,"11h rain, 2h heavy rain, 2h snow, 1h fog, 1h freezing rain/ice",Mon 06:00,1.335,0.32,0.03,1.033325,1.049,0.21
 92,Blackford,39.3,39.3,18.7,4.3,True,other_in,78.5217284671533,"9h rain, 7h freezing rain/ice, 4h snow, 2h heavy snow, 1h heavy rain",Mon 07:00,1.636,0.59,0.0,1.05939,1.3,0.21
-91,Ohio,45.7,45.7,23.3,4.3,True,other_in,59.44502189781023,"8h rain, 6h heavy rain, 1h fog",Mon 07:00,1.238,0.03,0.06,1.00584,1.3,0.18
+91,Ohio,45.7,45.7,23.3,4.3,True,other_in,59.44502189781023,"8h rain, 6h heavy rain, 1h fog",Mon 07:00,1.238,0.03,0.06,1.00583,1.3,0.18
